@@ -1,0 +1,14 @@
+Chakram adds a new weapon type, the chakram! This weapon is crafted from echo shards and breeze rods, and has several enchantments exclusive to it that can only be found in ancient city loot chests. The chakram was designed to feel like the mace, in that it's a new weapon type from a specific area of the game that feels fresh!
+
+Mod downloads are available on Modrinth, but this is first and foremost a datapack. This means that there may be some quirks that set it aside from other mods made specifically for their respective mod loaders.
+
+# Recipe
+This recipe is given to you the first time you pick up an echo shard
+
+![javaw_BAkVW6mcHF](https://github.com/user-attachments/assets/6b084c26-9198-4f3a-bee4-5923e1a6ed79)
+
+# Enchantments
+* Lightweight
+* Bouncing
+* Phasing
+* Harvesting
