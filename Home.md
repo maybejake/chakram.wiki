@@ -14,4 +14,4 @@ https://github.com/user-attachments/assets/7a06ea47-2f64-409c-8024-c536844888a2
 * [Lightweight](https://github.com/maybejake/chakram/wiki/Lightweight)
 * [Bouncing](https://github.com/maybejake/chakram/wiki/Bouncing)
 * [Phasing](https://github.com/maybejake/chakram/wiki/Phasing)
-* Harvesting
+* [https://github.com/maybejake/chakram/wiki/Harvesting](Harvesting)
