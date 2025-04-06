@@ -11,7 +11,7 @@ This recipe is given to you the first time you pick up an echo shard
 https://github.com/user-attachments/assets/7a06ea47-2f64-409c-8024-c536844888a2
 
 # Enchantments
-* Lightweight
+* [Lightweight](https://github.com/maybejake/chakram/wiki/Lightweight)
 * Bouncing
 * Phasing
 * Harvesting
