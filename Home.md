@@ -10,6 +10,10 @@ This recipe is given to you the first time you pick up an echo shard
 # Demonstration
 https://github.com/user-attachments/assets/7a06ea47-2f64-409c-8024-c536844888a2
 
+The chakram has no limit to the number of bounces it can do in one throw! However, its range is limited to 10 blocks by default
+
+https://github.com/user-attachments/assets/4c2e9dca-b4d9-45dc-a354-270b424c84e5
+
 # Enchantments
 * [Lightweight](https://github.com/maybejake/chakram/wiki/Lightweight)
 * [Bouncing](https://github.com/maybejake/chakram/wiki/Bouncing)
