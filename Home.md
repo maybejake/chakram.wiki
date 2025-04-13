@@ -14,8 +14,12 @@ The chakram has no limit to the number of times it can ricochet in one throw! Ho
 
 https://github.com/user-attachments/assets/4c2e9dca-b4d9-45dc-a354-270b424c84e5
 
+# Ricochet Damage
+As said previously, each ricochet in a throw will made the chakram do more damage. Specifically, it's 2 damage for the first 5 ricochets, then 1 for every one after that. Hitting a target after a ricochet gives a visual indicator on the target.
+
 # Enchantments
 * [Lightweight](https://github.com/maybejake/chakram/wiki/Lightweight)
 * [Bouncing](https://github.com/maybejake/chakram/wiki/Bouncing)
 * [Phasing](https://github.com/maybejake/chakram/wiki/Phasing)
 * [Harvesting](https://github.com/maybejake/chakram/wiki/Harvesting)
+* [Ricochet[(https://github.com/maybejake/chakram/wiki/Ricochet)
