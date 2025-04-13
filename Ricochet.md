@@ -1,0 +1,1 @@
+The Ricochet enchantment increases the amount of damage the chakram gains per ricochet by 0.5 damage per level.
