@@ -8,8 +8,6 @@ This recipe is given to you the first time you pick up an echo shard
 ![javaw_BAkVW6mcHF](https://github.com/user-attachments/assets/6b084c26-9198-4f3a-bee4-5923e1a6ed79)
 
 # Demonstration
-https://github.com/user-attachments/assets/7a06ea47-2f64-409c-8024-c536844888a2
-
 The chakram has no limit to the number of times it can ricochet in one throw! However, its range is 10 blocks by default. Also, each ricochet in a throw will increase the chakram's damage
 
 https://github.com/user-attachments/assets/4c2e9dca-b4d9-45dc-a354-270b424c84e5
@@ -17,7 +15,7 @@ https://github.com/user-attachments/assets/4c2e9dca-b4d9-45dc-a354-270b424c84e5
 # Ricochet Damage
 As said previously, each ricochet will made the chakram do more damage. Specifically, it's 2 damage for the first 5 ricochets, then 1 for every one after that. Hitting a target after a ricochet gives a visual indicator on the target.
 
-https://github.com/user-attachments/assets/deb04bf1-c88b-455f-8e80-1e3bc39c2b1b
+https://github.com/user-attachments/assets/563793be-9e5f-4ae0-a3a0-f04b1e67c931
 
 # Enchantments
 * [Lightweight](https://github.com/maybejake/chakram/wiki/Lightweight)
