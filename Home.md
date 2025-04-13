@@ -15,7 +15,7 @@ https://github.com/user-attachments/assets/4c2e9dca-b4d9-45dc-a354-270b424c84e5
 # Ricochet Damage
 As said previously, each ricochet will made the chakram do more damage. Specifically, it's 2 damage for the first 5 ricochets, then 1 for every one after that. Hitting a target after a ricochet gives a visual indicator on the target.
 
-https://github.com/user-attachments/assets/563793be-9e5f-4ae0-a3a0-f04b1e67c931
+https://github.com/user-attachments/assets/8fb16102-1db4-4c8b-93a1-e63d32f805db
 
 # Enchantments
 * [Lightweight](https://github.com/maybejake/chakram/wiki/Lightweight)
