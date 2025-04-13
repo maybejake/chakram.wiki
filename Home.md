@@ -22,4 +22,4 @@ As said previously, each ricochet will made the chakram do more damage. Specific
 * [Bouncing](https://github.com/maybejake/chakram/wiki/Bouncing)
 * [Phasing](https://github.com/maybejake/chakram/wiki/Phasing)
 * [Harvesting](https://github.com/maybejake/chakram/wiki/Harvesting)
-* [Ricochet[(https://github.com/maybejake/chakram/wiki/Ricochet)
+* [Ricochet](https://github.com/maybejake/chakram/wiki/Ricochet)
